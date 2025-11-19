@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Harley Gon\u00E7alves\\Desktop\\Anota\u00E7\u00F5es\\Udemy\\C#\\Projetos Programa\u00E7\u00E3o\\Testes e treinos\\Exerc\u00EDcios Fixa\u00E7\u00E3o\\ExerciciosSecao04\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{851249B2-F611-49B0-9CDB-0560F476185A}|ExerciciosSecao04.csproj|c:\\users\\harley gon\u00E7alves\\desktop\\anota\u00E7\u00F5es\\udemy\\c#\\projetos programa\u00E7\u00E3o\\testes e treinos\\exerc\u00EDcios fixa\u00E7\u00E3o\\exerciciossecao04\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{851249B2-F611-49B0-9CDB-0560F476185A}|ExerciciosSecao04.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{851249B2-F611-49B0-9CDB-0560F476185A}|ExerciciosSecao04.csproj|c:\\users\\harley gon\u00E7alves\\desktop\\anota\u00E7\u00F5es\\udemy\\c#\\projetos programa\u00E7\u00E3o\\testes e treinos\\exerc\u00EDcios fixa\u00E7\u00E3o\\exerciciossecao04\\funcionario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{851249B2-F611-49B0-9CDB-0560F476185A}|ExerciciosSecao04.csproj|solutionrelative:funcionario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{851249B2-F611-49B0-9CDB-0560F476185A}|ExerciciosSecao04.csproj|c:\\users\\harley gon\u00E7alves\\desktop\\anota\u00E7\u00F5es\\udemy\\c#\\projetos programa\u00E7\u00E3o\\testes e treinos\\exerc\u00EDcios fixa\u00E7\u00E3o\\exerciciossecao04\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{851249B2-F611-49B0-9CDB-0560F476185A}|ExerciciosSecao04.csproj|solutionrelative:aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{851249B2-F611-49B0-9CDB-0560F476185A}|ExerciciosSecao04.csproj|c:\\users\\harley gon\u00E7alves\\desktop\\anota\u00E7\u00F5es\\udemy\\c#\\projetos programa\u00E7\u00E3o\\testes e treinos\\exerc\u00EDcios fixa\u00E7\u00E3o\\exerciciossecao04\\retangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{851249B2-F611-49B0-9CDB-0560F476185A}|ExerciciosSecao04.csproj|solutionrelative:retangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Aluno.cs",
+              "DocumentMoniker": "C:\\Users\\Harley Gon\u00E7alves\\Desktop\\Anota\u00E7\u00F5es\\Udemy\\C#\\Projetos Programa\u00E7\u00E3o\\Testes e treinos\\Exerc\u00EDcios Fixa\u00E7\u00E3o\\ExerciciosSecao04\\Aluno.cs",
+              "RelativeDocumentMoniker": "Aluno.cs",
+              "ToolTip": "C:\\Users\\Harley Gon\u00E7alves\\Desktop\\Anota\u00E7\u00F5es\\Udemy\\C#\\Projetos Programa\u00E7\u00E3o\\Testes e treinos\\Exerc\u00EDcios Fixa\u00E7\u00E3o\\ExerciciosSecao04\\Aluno.cs",
+              "RelativeToolTip": "Aluno.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T18:53:14.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Funcionario.cs",
+              "DocumentMoniker": "C:\\Users\\Harley Gon\u00E7alves\\Desktop\\Anota\u00E7\u00F5es\\Udemy\\C#\\Projetos Programa\u00E7\u00E3o\\Testes e treinos\\Exerc\u00EDcios Fixa\u00E7\u00E3o\\ExerciciosSecao04\\Funcionario.cs",
+              "RelativeDocumentMoniker": "Funcionario.cs",
+              "ToolTip": "C:\\Users\\Harley Gon\u00E7alves\\Desktop\\Anota\u00E7\u00F5es\\Udemy\\C#\\Projetos Programa\u00E7\u00E3o\\Testes e treinos\\Exerc\u00EDcios Fixa\u00E7\u00E3o\\ExerciciosSecao04\\Funcionario.cs",
+              "RelativeToolTip": "Funcionario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T18:15:14.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Retangulo.cs",
+              "DocumentMoniker": "C:\\Users\\Harley Gon\u00E7alves\\Desktop\\Anota\u00E7\u00F5es\\Udemy\\C#\\Projetos Programa\u00E7\u00E3o\\Testes e treinos\\Exerc\u00EDcios Fixa\u00E7\u00E3o\\ExerciciosSecao04\\Retangulo.cs",
+              "RelativeDocumentMoniker": "Retangulo.cs",
+              "ToolTip": "C:\\Users\\Harley Gon\u00E7alves\\Desktop\\Anota\u00E7\u00F5es\\Udemy\\C#\\Projetos Programa\u00E7\u00E3o\\Testes e treinos\\Exerc\u00EDcios Fixa\u00E7\u00E3o\\ExerciciosSecao04\\Retangulo.cs",
+              "RelativeToolTip": "Retangulo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T17:52:09.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Harley Gon\u00E7alves\\Desktop\\Anota\u00E7\u00F5es\\Udemy\\C#\\Projetos Programa\u00E7\u00E3o\\Testes e treinos\\Exerc\u00EDcios Fixa\u00E7\u00E3o\\ExerciciosSecao04\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Harley Gon\u00E7alves\\Desktop\\Anota\u00E7\u00F5es\\Udemy\\C#\\Projetos Programa\u00E7\u00E3o\\Testes e treinos\\Exerc\u00EDcios Fixa\u00E7\u00E3o\\ExerciciosSecao04\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAC8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T17:41:55.069Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

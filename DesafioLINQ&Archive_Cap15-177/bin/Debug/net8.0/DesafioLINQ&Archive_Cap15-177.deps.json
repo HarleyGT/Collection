@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "DesafioLINQ&Archive_Cap15-177/1.0.0": {
+        "runtime": {
+          "DesafioLINQ&Archive_Cap15-177.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DesafioLINQ&Archive_Cap15-177/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

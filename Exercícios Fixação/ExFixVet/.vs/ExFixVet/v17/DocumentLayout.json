@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Harley Gon\u00E7alves\\Desktop\\Anota\u00E7\u00F5es\\Udemy\\C#\\Projetos Programa\u00E7\u00E3o\\Testes e treinos\\Exerc\u00EDcios Fixa\u00E7\u00E3o\\ExFixVet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1E01DE-4724-40A0-AADA-1A576A782B3B}|ExFixVet\\ExFixVet.csproj|c:\\users\\harley gon\u00E7alves\\desktop\\anota\u00E7\u00F5es\\udemy\\c#\\projetos programa\u00E7\u00E3o\\testes e treinos\\exerc\u00EDcios fixa\u00E7\u00E3o\\exfixvet\\exfixvet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1E01DE-4724-40A0-AADA-1A576A782B3B}|ExFixVet\\ExFixVet.csproj|solutionrelative:exfixvet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1E01DE-4724-40A0-AADA-1A576A782B3B}|ExFixVet\\ExFixVet.csproj|c:\\users\\harley gon\u00E7alves\\desktop\\anota\u00E7\u00F5es\\udemy\\c#\\projetos programa\u00E7\u00E3o\\testes e treinos\\exerc\u00EDcios fixa\u00E7\u00E3o\\exfixvet\\exfixvet\\rent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1E01DE-4724-40A0-AADA-1A576A782B3B}|ExFixVet\\ExFixVet.csproj|solutionrelative:exfixvet\\rent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Harley Gon\u00E7alves\\Desktop\\Anota\u00E7\u00F5es\\Udemy\\C#\\Projetos Programa\u00E7\u00E3o\\Testes e treinos\\Exerc\u00EDcios Fixa\u00E7\u00E3o\\ExFixVet\\ExFixVet\\Program.cs",
+              "RelativeDocumentMoniker": "ExFixVet\\Program.cs",
+              "ToolTip": "C:\\Users\\Harley Gon\u00E7alves\\Desktop\\Anota\u00E7\u00F5es\\Udemy\\C#\\Projetos Programa\u00E7\u00E3o\\Testes e treinos\\Exerc\u00EDcios Fixa\u00E7\u00E3o\\ExFixVet\\ExFixVet\\Program.cs",
+              "RelativeToolTip": "ExFixVet\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T18:03:33.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Rent.cs",
+              "DocumentMoniker": "C:\\Users\\Harley Gon\u00E7alves\\Desktop\\Anota\u00E7\u00F5es\\Udemy\\C#\\Projetos Programa\u00E7\u00E3o\\Testes e treinos\\Exerc\u00EDcios Fixa\u00E7\u00E3o\\ExFixVet\\ExFixVet\\Rent.cs",
+              "RelativeDocumentMoniker": "ExFixVet\\Rent.cs",
+              "ToolTip": "C:\\Users\\Harley Gon\u00E7alves\\Desktop\\Anota\u00E7\u00F5es\\Udemy\\C#\\Projetos Programa\u00E7\u00E3o\\Testes e treinos\\Exerc\u00EDcios Fixa\u00E7\u00E3o\\ExFixVet\\ExFixVet\\Rent.cs",
+              "RelativeToolTip": "ExFixVet\\Rent.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwBIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T18:31:37.565Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

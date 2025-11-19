@@ -1,0 +1,14 @@
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\heritage\bin\Debug\net8.0\heritage.exe
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\heritage\bin\Debug\net8.0\heritage.deps.json
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\heritage\bin\Debug\net8.0\heritage.runtimeconfig.json
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\heritage\bin\Debug\net8.0\heritage.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\heritage\bin\Debug\net8.0\heritage.pdb
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\heritage\obj\Debug\net8.0\heritage.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\heritage\obj\Debug\net8.0\heritage.AssemblyInfoInputs.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\heritage\obj\Debug\net8.0\heritage.AssemblyInfo.cs
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\heritage\obj\Debug\net8.0\heritage.csproj.CoreCompileInputs.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\heritage\obj\Debug\net8.0\heritage.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\heritage\obj\Debug\net8.0\refint\heritage.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\heritage\obj\Debug\net8.0\heritage.pdb
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\heritage\obj\Debug\net8.0\heritage.genruntimeconfig.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\heritage\obj\Debug\net8.0\ref\heritage.dll

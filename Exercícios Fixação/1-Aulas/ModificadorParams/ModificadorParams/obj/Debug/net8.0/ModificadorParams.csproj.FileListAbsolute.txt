@@ -1,0 +1,14 @@
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ModificadorParams\ModificadorParams\bin\Debug\net8.0\ModificadorParams.exe
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ModificadorParams\ModificadorParams\bin\Debug\net8.0\ModificadorParams.deps.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ModificadorParams\ModificadorParams\bin\Debug\net8.0\ModificadorParams.runtimeconfig.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ModificadorParams\ModificadorParams\bin\Debug\net8.0\ModificadorParams.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ModificadorParams\ModificadorParams\bin\Debug\net8.0\ModificadorParams.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ModificadorParams\ModificadorParams\obj\Debug\net8.0\ModificadorParams.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ModificadorParams\ModificadorParams\obj\Debug\net8.0\ModificadorParams.AssemblyInfoInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ModificadorParams\ModificadorParams\obj\Debug\net8.0\ModificadorParams.AssemblyInfo.cs
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ModificadorParams\ModificadorParams\obj\Debug\net8.0\ModificadorParams.csproj.CoreCompileInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ModificadorParams\ModificadorParams\obj\Debug\net8.0\ModificadorParams.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ModificadorParams\ModificadorParams\obj\Debug\net8.0\refint\ModificadorParams.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ModificadorParams\ModificadorParams\obj\Debug\net8.0\ModificadorParams.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ModificadorParams\ModificadorParams\obj\Debug\net8.0\ModificadorParams.genruntimeconfig.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ModificadorParams\ModificadorParams\obj\Debug\net8.0\ref\ModificadorParams.dll

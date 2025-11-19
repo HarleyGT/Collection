@@ -1,0 +1,28 @@
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\bin\Debug\net8.0\StringThings.exe
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\bin\Debug\net8.0\StringThings.deps.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\bin\Debug\net8.0\StringThings.runtimeconfig.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\bin\Debug\net8.0\StringThings.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\bin\Debug\net8.0\StringThings.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\StringThings.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\StringThings.AssemblyInfoInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\StringThings.AssemblyInfo.cs
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\StringThings.csproj.CoreCompileInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\StringThings.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\refint\StringThings.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\StringThings.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\StringThings.genruntimeconfig.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\ref\StringThings.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\bin\Debug\net8.0\StringThings.exe
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\bin\Debug\net8.0\StringThings.deps.json
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\bin\Debug\net8.0\StringThings.runtimeconfig.json
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\bin\Debug\net8.0\StringThings.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\bin\Debug\net8.0\StringThings.pdb
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\StringThings.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\StringThings.AssemblyInfoInputs.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\StringThings.AssemblyInfo.cs
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\StringThings.csproj.CoreCompileInputs.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\StringThings.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\refint\StringThings.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\StringThings.pdb
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\StringThings.genruntimeconfig.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\StringThings\StringThings\obj\Debug\net8.0\ref\StringThings.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "DesafioExceptions_Cap10/1.0.0": {
+        "runtime": {
+          "DesafioExceptions_Cap10.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DesafioExceptions_Cap10/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

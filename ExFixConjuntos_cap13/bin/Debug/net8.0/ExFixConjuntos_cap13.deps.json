@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ExFixConjuntos_cap13/1.0.0": {
+        "runtime": {
+          "ExFixConjuntos_cap13.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ExFixConjuntos_cap13/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

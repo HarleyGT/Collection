@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ExercícioResolvido_LINQ_Cap15-176/1.0.0": {
+        "runtime": {
+          "ExercícioResolvido_LINQ_Cap15-176.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ExercícioResolvido_LINQ_Cap15-176/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

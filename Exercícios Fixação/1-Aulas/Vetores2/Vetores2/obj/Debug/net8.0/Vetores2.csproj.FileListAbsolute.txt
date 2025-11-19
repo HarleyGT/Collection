@@ -1,0 +1,14 @@
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\Vetores2\Vetores2\bin\Debug\net8.0\Vetores2.exe
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\Vetores2\Vetores2\bin\Debug\net8.0\Vetores2.deps.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\Vetores2\Vetores2\bin\Debug\net8.0\Vetores2.runtimeconfig.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\Vetores2\Vetores2\bin\Debug\net8.0\Vetores2.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\Vetores2\Vetores2\bin\Debug\net8.0\Vetores2.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\Vetores2\Vetores2\obj\Debug\net8.0\Vetores2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\Vetores2\Vetores2\obj\Debug\net8.0\Vetores2.AssemblyInfoInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\Vetores2\Vetores2\obj\Debug\net8.0\Vetores2.AssemblyInfo.cs
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\Vetores2\Vetores2\obj\Debug\net8.0\Vetores2.csproj.CoreCompileInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\Vetores2\Vetores2\obj\Debug\net8.0\Vetores2.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\Vetores2\Vetores2\obj\Debug\net8.0\refint\Vetores2.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\Vetores2\Vetores2\obj\Debug\net8.0\Vetores2.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\Vetores2\Vetores2\obj\Debug\net8.0\Vetores2.genruntimeconfig.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\Vetores2\Vetores2\obj\Debug\net8.0\ref\Vetores2.dll

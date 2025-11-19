@@ -1,0 +1,14 @@
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ProdutosEmEstoque\bin\Debug\net8.0\ProdutosEmEstoque.exe
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ProdutosEmEstoque\bin\Debug\net8.0\ProdutosEmEstoque.deps.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ProdutosEmEstoque\bin\Debug\net8.0\ProdutosEmEstoque.runtimeconfig.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ProdutosEmEstoque\bin\Debug\net8.0\ProdutosEmEstoque.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ProdutosEmEstoque\bin\Debug\net8.0\ProdutosEmEstoque.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ProdutosEmEstoque\obj\Debug\net8.0\ProdutosEmEstoque.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ProdutosEmEstoque\obj\Debug\net8.0\ProdutosEmEstoque.AssemblyInfoInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ProdutosEmEstoque\obj\Debug\net8.0\ProdutosEmEstoque.AssemblyInfo.cs
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ProdutosEmEstoque\obj\Debug\net8.0\ProdutosEmEstoque.csproj.CoreCompileInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ProdutosEmEstoque\obj\Debug\net8.0\ProdutosEmEstoque.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ProdutosEmEstoque\obj\Debug\net8.0\refint\ProdutosEmEstoque.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ProdutosEmEstoque\obj\Debug\net8.0\ProdutosEmEstoque.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ProdutosEmEstoque\obj\Debug\net8.0\ProdutosEmEstoque.genruntimeconfig.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ProdutosEmEstoque\obj\Debug\net8.0\ref\ProdutosEmEstoque.dll

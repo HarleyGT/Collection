@@ -1,0 +1,14 @@
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\bancoExFix\bancoExFix\bin\Debug\net8.0\bancoExFix.exe
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\bancoExFix\bancoExFix\bin\Debug\net8.0\bancoExFix.deps.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\bancoExFix\bancoExFix\bin\Debug\net8.0\bancoExFix.runtimeconfig.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\bancoExFix\bancoExFix\bin\Debug\net8.0\bancoExFix.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\bancoExFix\bancoExFix\bin\Debug\net8.0\bancoExFix.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\bancoExFix\bancoExFix\obj\Debug\net8.0\bancoExFix.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\bancoExFix\bancoExFix\obj\Debug\net8.0\bancoExFix.AssemblyInfoInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\bancoExFix\bancoExFix\obj\Debug\net8.0\bancoExFix.AssemblyInfo.cs
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\bancoExFix\bancoExFix\obj\Debug\net8.0\bancoExFix.csproj.CoreCompileInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\bancoExFix\bancoExFix\obj\Debug\net8.0\bancoExFix.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\bancoExFix\bancoExFix\obj\Debug\net8.0\refint\bancoExFix.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\bancoExFix\bancoExFix\obj\Debug\net8.0\bancoExFix.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\bancoExFix\bancoExFix\obj\Debug\net8.0\bancoExFix.genruntimeconfig.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\bancoExFix\bancoExFix\obj\Debug\net8.0\ref\bancoExFix.dll

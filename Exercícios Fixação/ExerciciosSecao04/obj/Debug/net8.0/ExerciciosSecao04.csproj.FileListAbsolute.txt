@@ -1,0 +1,14 @@
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerciciosSecao04\obj\Debug\net8.0\ExerciciosSecao04.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerciciosSecao04\obj\Debug\net8.0\ExerciciosSecao04.AssemblyInfoInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerciciosSecao04\obj\Debug\net8.0\ExerciciosSecao04.AssemblyInfo.cs
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerciciosSecao04\obj\Debug\net8.0\ExerciciosSecao04.csproj.CoreCompileInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerciciosSecao04\bin\Debug\net8.0\ExerciciosSecao04.exe
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerciciosSecao04\bin\Debug\net8.0\ExerciciosSecao04.deps.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerciciosSecao04\bin\Debug\net8.0\ExerciciosSecao04.runtimeconfig.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerciciosSecao04\bin\Debug\net8.0\ExerciciosSecao04.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerciciosSecao04\bin\Debug\net8.0\ExerciciosSecao04.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerciciosSecao04\obj\Debug\net8.0\ExerciciosSecao04.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerciciosSecao04\obj\Debug\net8.0\refint\ExerciciosSecao04.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerciciosSecao04\obj\Debug\net8.0\ExerciciosSecao04.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerciciosSecao04\obj\Debug\net8.0\ExerciciosSecao04.genruntimeconfig.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerciciosSecao04\obj\Debug\net8.0\ref\ExerciciosSecao04.dll

@@ -1,0 +1,14 @@
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\TimeThings\obj\Debug\net8.0\TimeThings.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\TimeThings\obj\Debug\net8.0\TimeThings.AssemblyInfoInputs.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\TimeThings\obj\Debug\net8.0\TimeThings.AssemblyInfo.cs
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\TimeThings\obj\Debug\net8.0\TimeThings.csproj.CoreCompileInputs.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\TimeThings\bin\Debug\net8.0\TimeThings.exe
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\TimeThings\bin\Debug\net8.0\TimeThings.deps.json
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\TimeThings\bin\Debug\net8.0\TimeThings.runtimeconfig.json
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\TimeThings\bin\Debug\net8.0\TimeThings.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\TimeThings\bin\Debug\net8.0\TimeThings.pdb
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\TimeThings\obj\Debug\net8.0\TimeThings.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\TimeThings\obj\Debug\net8.0\refint\TimeThings.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\TimeThings\obj\Debug\net8.0\TimeThings.pdb
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\TimeThings\obj\Debug\net8.0\TimeThings.genruntimeconfig.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\TimeThings\obj\Debug\net8.0\ref\TimeThings.dll

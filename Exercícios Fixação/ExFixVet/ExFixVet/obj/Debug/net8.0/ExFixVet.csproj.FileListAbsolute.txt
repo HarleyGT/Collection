@@ -1,0 +1,14 @@
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExFixVet\ExFixVet\bin\Debug\net8.0\ExFixVet.exe
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExFixVet\ExFixVet\bin\Debug\net8.0\ExFixVet.deps.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExFixVet\ExFixVet\bin\Debug\net8.0\ExFixVet.runtimeconfig.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExFixVet\ExFixVet\bin\Debug\net8.0\ExFixVet.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExFixVet\ExFixVet\bin\Debug\net8.0\ExFixVet.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExFixVet\ExFixVet\obj\Debug\net8.0\ExFixVet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExFixVet\ExFixVet\obj\Debug\net8.0\ExFixVet.AssemblyInfoInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExFixVet\ExFixVet\obj\Debug\net8.0\ExFixVet.AssemblyInfo.cs
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExFixVet\ExFixVet\obj\Debug\net8.0\ExFixVet.csproj.CoreCompileInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExFixVet\ExFixVet\obj\Debug\net8.0\ExFixVet.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExFixVet\ExFixVet\obj\Debug\net8.0\refint\ExFixVet.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExFixVet\ExFixVet\obj\Debug\net8.0\ExFixVet.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExFixVet\ExFixVet\obj\Debug\net8.0\ExFixVet.genruntimeconfig.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExFixVet\ExFixVet\obj\Debug\net8.0\ref\ExFixVet.dll

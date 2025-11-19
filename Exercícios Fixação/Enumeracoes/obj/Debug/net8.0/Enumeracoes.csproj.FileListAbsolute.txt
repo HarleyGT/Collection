@@ -1,0 +1,14 @@
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\Enumeracoes\bin\Debug\net8.0\Enumeracoes.exe
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\Enumeracoes\bin\Debug\net8.0\Enumeracoes.deps.json
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\Enumeracoes\bin\Debug\net8.0\Enumeracoes.runtimeconfig.json
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\Enumeracoes\bin\Debug\net8.0\Enumeracoes.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\Enumeracoes\bin\Debug\net8.0\Enumeracoes.pdb
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\Enumeracoes\obj\Debug\net8.0\Enumeracoes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\Enumeracoes\obj\Debug\net8.0\Enumeracoes.AssemblyInfoInputs.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\Enumeracoes\obj\Debug\net8.0\Enumeracoes.AssemblyInfo.cs
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\Enumeracoes\obj\Debug\net8.0\Enumeracoes.csproj.CoreCompileInputs.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\Enumeracoes\obj\Debug\net8.0\Enumeracoes.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\Enumeracoes\obj\Debug\net8.0\refint\Enumeracoes.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\Enumeracoes\obj\Debug\net8.0\Enumeracoes.pdb
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\Enumeracoes\obj\Debug\net8.0\Enumeracoes.genruntimeconfig.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\Enumeracoes\obj\Debug\net8.0\ref\Enumeracoes.dll

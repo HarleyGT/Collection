@@ -1,0 +1,14 @@
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerResolCap09_pt1\bin\Debug\net8.0\ExerResolCap09_pt1.exe
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerResolCap09_pt1\bin\Debug\net8.0\ExerResolCap09_pt1.deps.json
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerResolCap09_pt1\bin\Debug\net8.0\ExerResolCap09_pt1.runtimeconfig.json
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerResolCap09_pt1\bin\Debug\net8.0\ExerResolCap09_pt1.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerResolCap09_pt1\bin\Debug\net8.0\ExerResolCap09_pt1.pdb
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerResolCap09_pt1\obj\Debug\net8.0\ExerResolCap09_pt1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerResolCap09_pt1\obj\Debug\net8.0\ExerResolCap09_pt1.AssemblyInfoInputs.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerResolCap09_pt1\obj\Debug\net8.0\ExerResolCap09_pt1.AssemblyInfo.cs
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerResolCap09_pt1\obj\Debug\net8.0\ExerResolCap09_pt1.csproj.CoreCompileInputs.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerResolCap09_pt1\obj\Debug\net8.0\ExerResolCap09_pt1.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerResolCap09_pt1\obj\Debug\net8.0\refint\ExerResolCap09_pt1.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerResolCap09_pt1\obj\Debug\net8.0\ExerResolCap09_pt1.pdb
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerResolCap09_pt1\obj\Debug\net8.0\ExerResolCap09_pt1.genruntimeconfig.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ExerResolCap09_pt1\obj\Debug\net8.0\ref\ExerResolCap09_pt1.dll

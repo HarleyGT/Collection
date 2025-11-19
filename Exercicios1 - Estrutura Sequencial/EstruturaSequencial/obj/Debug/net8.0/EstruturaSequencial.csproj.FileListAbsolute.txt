@@ -1,0 +1,14 @@
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercicios1 - Estrutura Sequencial\EstruturaSequencial\bin\Debug\net8.0\EstruturaSequencial.exe
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercicios1 - Estrutura Sequencial\EstruturaSequencial\bin\Debug\net8.0\EstruturaSequencial.deps.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercicios1 - Estrutura Sequencial\EstruturaSequencial\bin\Debug\net8.0\EstruturaSequencial.runtimeconfig.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercicios1 - Estrutura Sequencial\EstruturaSequencial\bin\Debug\net8.0\EstruturaSequencial.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercicios1 - Estrutura Sequencial\EstruturaSequencial\bin\Debug\net8.0\EstruturaSequencial.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercicios1 - Estrutura Sequencial\EstruturaSequencial\obj\Debug\net8.0\EstruturaSequencial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercicios1 - Estrutura Sequencial\EstruturaSequencial\obj\Debug\net8.0\EstruturaSequencial.AssemblyInfoInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercicios1 - Estrutura Sequencial\EstruturaSequencial\obj\Debug\net8.0\EstruturaSequencial.AssemblyInfo.cs
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercicios1 - Estrutura Sequencial\EstruturaSequencial\obj\Debug\net8.0\EstruturaSequencial.csproj.CoreCompileInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercicios1 - Estrutura Sequencial\EstruturaSequencial\obj\Debug\net8.0\EstruturaSequencial.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercicios1 - Estrutura Sequencial\EstruturaSequencial\obj\Debug\net8.0\refint\EstruturaSequencial.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercicios1 - Estrutura Sequencial\EstruturaSequencial\obj\Debug\net8.0\EstruturaSequencial.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercicios1 - Estrutura Sequencial\EstruturaSequencial\obj\Debug\net8.0\EstruturaSequencial.genruntimeconfig.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercicios1 - Estrutura Sequencial\EstruturaSequencial\obj\Debug\net8.0\ref\EstruturaSequencial.dll

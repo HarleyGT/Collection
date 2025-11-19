@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExFixVet", "ExFixVet\ExFixVet.csproj", "{9E1E01DE-4724-40A0-AADA-1A576A782B3B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9E1E01DE-4724-40A0-AADA-1A576A782B3B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E1E01DE-4724-40A0-AADA-1A576A782B3B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E1E01DE-4724-40A0-AADA-1A576A782B3B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E1E01DE-4724-40A0-AADA-1A576A782B3B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {46696EF2-77E0-47B8-BEA4-CCA4FFF62824}
+	EndGlobalSection
+EndGlobal

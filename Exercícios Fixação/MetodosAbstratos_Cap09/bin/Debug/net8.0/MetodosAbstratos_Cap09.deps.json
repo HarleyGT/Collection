@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MetodosAbstratos_Cap09/1.0.0": {
+        "runtime": {
+          "MetodosAbstratos_Cap09.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MetodosAbstratos_Cap09/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

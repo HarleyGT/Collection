@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExerResolCap09_pt1", "ExerResolCap09_pt1.csproj", "{AF29D54B-295B-4699-93DD-293CF1EED051}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AF29D54B-295B-4699-93DD-293CF1EED051}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF29D54B-295B-4699-93DD-293CF1EED051}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF29D54B-295B-4699-93DD-293CF1EED051}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF29D54B-295B-4699-93DD-293CF1EED051}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CE8B03FC-3555-46D5-87BF-5DF66A78A5F6}
+	EndGlobalSection
+EndGlobal

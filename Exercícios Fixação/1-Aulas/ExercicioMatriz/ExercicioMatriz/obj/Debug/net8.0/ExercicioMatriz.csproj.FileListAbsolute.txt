@@ -1,0 +1,14 @@
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ExercicioMatriz\ExercicioMatriz\bin\Debug\net8.0\ExercicioMatriz.exe
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ExercicioMatriz\ExercicioMatriz\bin\Debug\net8.0\ExercicioMatriz.deps.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ExercicioMatriz\ExercicioMatriz\bin\Debug\net8.0\ExercicioMatriz.runtimeconfig.json
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ExercicioMatriz\ExercicioMatriz\bin\Debug\net8.0\ExercicioMatriz.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ExercicioMatriz\ExercicioMatriz\bin\Debug\net8.0\ExercicioMatriz.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ExercicioMatriz\ExercicioMatriz\obj\Debug\net8.0\ExercicioMatriz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ExercicioMatriz\ExercicioMatriz\obj\Debug\net8.0\ExercicioMatriz.AssemblyInfoInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ExercicioMatriz\ExercicioMatriz\obj\Debug\net8.0\ExercicioMatriz.AssemblyInfo.cs
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ExercicioMatriz\ExercicioMatriz\obj\Debug\net8.0\ExercicioMatriz.csproj.CoreCompileInputs.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ExercicioMatriz\ExercicioMatriz\obj\Debug\net8.0\ExercicioMatriz.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ExercicioMatriz\ExercicioMatriz\obj\Debug\net8.0\refint\ExercicioMatriz.dll
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ExercicioMatriz\ExercicioMatriz\obj\Debug\net8.0\ExercicioMatriz.pdb
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ExercicioMatriz\ExercicioMatriz\obj\Debug\net8.0\ExercicioMatriz.genruntimeconfig.cache
+C:\Users\Harley Gonçalves\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\1-Aulas\ExercicioMatriz\ExercicioMatriz\obj\Debug\net8.0\ref\ExercicioMatriz.dll

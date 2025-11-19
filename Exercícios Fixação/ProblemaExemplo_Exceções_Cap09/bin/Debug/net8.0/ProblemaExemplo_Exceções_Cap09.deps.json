@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ProblemaExemplo_Exceções_Cap09/1.0.0": {
+        "runtime": {
+          "ProblemaExemplo_Exceções_Cap09.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ProblemaExemplo_Exceções_Cap09/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

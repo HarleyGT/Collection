@@ -1,0 +1,14 @@
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ManipulacaoDeArquivos\bin\Debug\net8.0\ManipulacaoDeArquivos.exe
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ManipulacaoDeArquivos\bin\Debug\net8.0\ManipulacaoDeArquivos.deps.json
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ManipulacaoDeArquivos\bin\Debug\net8.0\ManipulacaoDeArquivos.runtimeconfig.json
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ManipulacaoDeArquivos\bin\Debug\net8.0\ManipulacaoDeArquivos.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ManipulacaoDeArquivos\bin\Debug\net8.0\ManipulacaoDeArquivos.pdb
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ManipulacaoDeArquivos\obj\Debug\net8.0\ManipulacaoDeArquivos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ManipulacaoDeArquivos\obj\Debug\net8.0\ManipulacaoDeArquivos.AssemblyInfoInputs.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ManipulacaoDeArquivos\obj\Debug\net8.0\ManipulacaoDeArquivos.AssemblyInfo.cs
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ManipulacaoDeArquivos\obj\Debug\net8.0\ManipulacaoDeArquivos.csproj.CoreCompileInputs.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ManipulacaoDeArquivos\obj\Debug\net8.0\ManipulacaoDeArquivos.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ManipulacaoDeArquivos\obj\Debug\net8.0\refint\ManipulacaoDeArquivos.dll
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ManipulacaoDeArquivos\obj\Debug\net8.0\ManipulacaoDeArquivos.pdb
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ManipulacaoDeArquivos\obj\Debug\net8.0\ManipulacaoDeArquivos.genruntimeconfig.cache
+C:\Users\harley.goncalves_gru\Desktop\Anotações\Udemy\C#\Projetos Programação\Testes e treinos\Exercícios Fixação\ManipulacaoDeArquivos\obj\Debug\net8.0\ref\ManipulacaoDeArquivos.dll
